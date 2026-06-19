@@ -47,6 +47,10 @@ http://localhost:4173
 
 ## Deployment
 
+Live Vercel URL:
+
+https://puja-ai-product-strategy.vercel.app
+
 This static site can be deployed directly to Vercel with no build command.
 
 Suggested Vercel settings:
