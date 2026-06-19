@@ -66,3 +66,7 @@ Suggested Vercel settings:
 - Testimonials, if available and approved
 - More precise offer scope, duration, and pricing
 - Speaking clips, pitch deck examples, or portfolio artifacts
+
+## UI/UX Pro Max improvement pass
+
+The page was upgraded using UI/UX Pro Max guidance: accessible/ethical design direction, Figtree + Noto Sans typography, calm cyan/health-green palette, stronger focus states, skip link, reduced-motion support, 44px+ touch targets, improved CTA hierarchy, and mobile-first responsive refinements.
